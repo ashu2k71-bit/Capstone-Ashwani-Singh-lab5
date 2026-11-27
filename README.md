@@ -31,4 +31,3 @@ developed using HTML5 and CSS3.
 ## How to Run
 Open index.html in any web browser.
 
-This is a static website using sample data.
